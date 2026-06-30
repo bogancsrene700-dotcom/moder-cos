@@ -1,0 +1,16 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { display: flex; background: #0b0b0b; color: white; font-family: sans-serif; min-height: 100vh; }
+
+/* Oldalsáv */
+.sidebar { width: 260px; background: #1a1a1a; padding: 25px; border-right: 1px solid #333; flex-shrink: 0; }
+.user-info { margin-bottom: 30px; border-bottom: 1px solid #333; padding-bottom: 20px; }
+.user-info h3 { color: #ffcc00; }
+.menu-item { display: block; padding: 15px 0; color: #aaa; text-decoration: none; font-weight: bold; }
+.menu-item:hover { color: #fff; }
+
+/* Fő tartalom */
+.main-content { flex-grow: 1; padding: 40px; }
+.card { background: #151515; padding: 25px; border-radius: 10px; border-left: 5px solid #ffcc00; margin-bottom: 20px; }
+.login-box { max-width: 400px; margin: 0 auto; background: #1a1a1a; padding: 30px; border-radius: 10px; text-align: center; }
+input { width: 100%; padding: 10px; margin: 10px 0; background: #0b0b0b; border: 1px solid #333; color: white; }
+button { width: 100%; padding: 10px; background: #ffcc00; border: none; font-weight: bold; cursor: pointer; }
